@@ -1,0 +1,135 @@
+MLOps - Machine Learning Operations
+DevOps - Development and Operations
+CI-CD - Continuous Integration Continuous Delivery/Deployment
+
+SDLC
+SAD TMC
+S - System Engineering (Requirement gathering)
+A - Analysis
+D - Design
+C - Coding
+T - Testing
+M - Maintenance
+
+Software
+Version controlling - git/GitHub
+CI/CD - githubactions,jenkins
+Virtualization,Container - Docker/Dockerhub
+Kubernetes - K8S
+MLFlow - Tracking mltraininig
+Cloud - Azure - create an account with azure
+Programming - python
+ml - scikit-learn
+flask  - api development
+
+microservices
+
+
+1. Create a simple webpage and check-in code into GitHub. Understand CI-CD
+Step 1 - create a webpage and run on live server
+visual studio code
+Create handson folder
+open folder in terminal
+set up live server using extension
+run the live server
+step 2 - check git is installed in your system
+open command prompt
+type 
+git --version
+
+if it is not installed 
+download from below link and install
+https://git-scm.com/install/windows
+step 3 - Login into GitHub.com
+in case you have not signed up.. then sign up
+step 4 - create a new repository in GitHub.com
+give name as fdpdemocicdnhce
+keep it as as public
+click on create repository
+copy the commands
+
+git init
+git add index.html
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/raghuprasadks/fdpdemocicdnhce.git
+git push -u origin main
+
+git config --global user.email "you@example.com"
+
+git config --global user.name "Your Name"
+
+
+Static website hosting
+
+click on Setting in GitHub.com under your repository
+
+on the left side pane click on pages
+under the branch select main
+and click save
+wait for some time and refresh the page
+you will get website url
+
+
+
+2. After every change in your code
+
+git status
+git add .
+git commit -m "updated index.html"
+git push
+
+click and watch  action menu
+you will find ci-cd pipe being executed
+
+
+Machine learning
+
+1. check python is installed in your system
+
+open command prompt
+python --version
+
+co-pilot in VS code
+
+
+Create a new python program to understand 
+linear regression using publicly available dataset
+
+create a virtual environment
+using following command
+
+python -m venv myenv
+
+to activate virtual environment
+
+.\myenv\Scripts\activate
+
+install required libraries
+
+pip install scikit-learn
+
+pip install pandas
+python linear_regression.py
+
+create logistic regression program using 
+publicly available dataset
+pip freeze >requirements.txt
+
+pip install -r requirements.txt
+
+3. How to resolve virtual environment activation script issue inside visual studio code
+
+https:/go.microsoft.com/fwlink/?LinkID=135170
+open above link
+
+look for remotesigned
+
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
+
+
+you have to run the above script in windowspowershell as an administrator
+
+right click on windowspowershell and run as administrator
+
