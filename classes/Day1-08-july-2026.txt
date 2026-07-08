@@ -133,3 +133,55 @@ you have to run the above script in windowspowershell as an administrator
 
 right click on windowspowershell and run as administrator
 
+www.kaushalya.tech
+click on git
+repositories
+nhce-fdp-mlops-july2026
+classes
+presentation->bonus->
+docker
+
+steps :
+search for docker desktop in windows search bar
+in case it is not available then download from
+
+https://docs.docker.com/desktop/setup/install/windows-install/
+
+create a dockerfile for linear_regression_demo.py
+
+
+docker build -t linear-regression-demo .
+
+docker run linear-regression-demo
+
+sign up
+https://hub.docker.com/
+
+command to push docker image to dockerhub
+docker login
+docker tag linear-regression-demo:latest prasadraghuks/linear-regression-demo:latest
+docker push prasadraghuks/linear-regression-demo:latest
+docker pull prasadraghuks/linear-regression-demo:latest
+
+
+Assignment
+Create docker image for logistic regression program
+run docker image
+push the docker image to docker hub
+pull the docker image of your friend
+run the pulled docker image
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
