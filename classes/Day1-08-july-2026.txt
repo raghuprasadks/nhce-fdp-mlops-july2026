@@ -171,6 +171,49 @@ push the docker image to docker hub
 pull the docker image of your friend
 run the pulled docker image
 
+docker commands
+1.command to list images in a docker
+
+docker images
+2. command to list docker container
+running containers
+docker ps
+running plus stopped containers
+docker ps -a
+
+3. command to run a container with a specific container name
+
+docker run --name <container_name> <image_name>
+
+example
+docker run --name linear-regression-demo-1 linear-regression-demo
+
+
+docker run --name my-container1 -p 80:80 nginx
+to test in browser localhost or 127.0.0.1
+
+docker run --name my-container2 -p 8080:80 nginx
+to test in browser localhost:8080 or 127.0.0.1:8080
+
+create account with azure
+
+
+ 
+
+
+
+4. command to remove a container
+
+
+
+
+
+
+
+
+
+
+
 
 
 
