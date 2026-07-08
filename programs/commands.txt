@@ -1,0 +1,88 @@
+mlflow ui
+mlflow server --host 0.0.0.0 --port 5000
+docker build -t linear-regression-demo .
+docker run --rm linear-regression-demo
+The flag --rm means “remove the container automatically after it exits.”
+
+docker build -f Dockerfile.api -t flask-linear-regression-api .
+docker run -p 5000:5000 flask-linear-regression-api
+The flag -f in Docker means “use a specific Dockerfile”.
+
+http://127.0.0.1:5000/health
+http://127.0.0.1:5000/predict
+
+{
+  "features": [0.03807591, 0.05068012, 0.06169621, 0.02187235, -0.0442235, -0.03482076, -0.04340085, -0.00259226, 0.01990842, -0.01764613]
+}
+
+docker login
+
+docker tag flask-linear-regression-api prasadraghuks/flask-linear-regression-api:latest
+docker push prasadraghuks/flask-linear-regression-api:latest
+
+to deploy on azure
+create an account with azure
+
+Open Azure Portal
+Click Create a resource
+Search for Container Instances
+Click Create
+Fill in:
+Subscription: your Pay-As-You-Go subscription
+Resource group: create one
+Container name: flask-api
+Region: choose East US or your nearest region
+Under Image, choose Docker Hub
+Enter:
+prasadraghuks/flask-linear-regression-api:latest
+Set OS type to Linux
+Under Ports, add 5000
+Under DNS name label, enter something like:
+flask-api-demo
+Click Review + create, then Create
+
+after deployment 
+open with public ip
+
+
+
+
+Azure cli
+Windows: https://aka.ms/installazurecliwindows
+macOS: https://aka.ms/InstallAzureCLIDebian
+Linux: https://learn.microsoft.com/cli/azure/install-azure-cli
+
+
+search for microsoft entra id 
+you will get tenant id
+e77539ca-c5b1-4a81-9893-dce93a6c3f32
+
+az --version
+az login
+az group create --name my-rg --location eastus
+az container create `
+  --resource-group my-rg `
+  --name flask-api `
+  --image prasadraghuks/flask-linear-regression-api:latest `
+  --ports 5000 `
+  --dns-name-label flask-api-demo `
+  --environment-variables PORT=5000
+
+http://flask-api-demo.eastus.azurecontainer.io:5000
+
+
+final
+
+az group create --name my-rg --location centralindia
+
+az container create \
+  --resource-group my-rg \
+  --name flask-api \
+  --image prasadraghuks/flask-linear-regression-api:latest \
+  --os-type Linux \
+  --cpu 1 \
+  --memory 1.5 \
+  --ports 5000 \
+  --ip-address Public \
+  --dns-name-label flask-api-demo \
+  --environment-variables PORT=5000
