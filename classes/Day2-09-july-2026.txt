@@ -31,11 +31,11 @@ docker user
 DOCKER_USERNAME - prasadraghuks
 secret key - 
 
-DOCKER_PASSWORD - dckr_pat_S2EDCuv6ADm5xRhOP7I30ccD7G8
+DOCKER_PASSWORD - <your docker password>
 
-docker pull prasadraghuks/cicd-web:e18a7287f8fe64993795095c5f68e54155d8de6c
+docker pull prasadraghuks/cicd-web:latest
 
-docker run -p 80:80 prasadraghuks/cicd-web:e18a7287f8fe64993795095c5f68e54155d8de6c
+docker run -p 80:80 prasadraghuks/cicd-web:latest
 open browser and type localhost
 
 
