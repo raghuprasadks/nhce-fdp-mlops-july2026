@@ -1,0 +1,42 @@
+Agenda
+1. CI-CD pipeline using githubactions
+nginx - webserver/reverse proxy server
+git,github,githubactions
+docker and dockerhub
+deploy it on cloud
+
+Step 1 - Download and install nginx
+
+https://nginx.org/en/docs/windows.html
+https://nginx.org/en/download.html
+Stable version
+nginx/Windows-1.30.3
+
+steps
+Step 1:
+Use visual studio code
+create cicd folder
+2. Create index.html file inside cicd folder
+3. Create cicddemo gitrepository in GitHub
+4. push the content of cicdemo into GitHub
+
+5. with co-pilot or any other ai chatbot give following prompt
+
+
+I want create ci-cd pipe line for web project. 
+I will be using nginx,docker,dockerhub and 
+githubactions
+
+docker user 
+DOCKER_USERNAME - prasadraghuks
+secret key - 
+
+DOCKER_PASSWORD - dckr_pat_S2EDCuv6ADm5xRhOP7I30ccD7G8
+
+docker pull prasadraghuks/cicd-web:e18a7287f8fe64993795095c5f68e54155d8de6c
+
+docker run -p 80:80 prasadraghuks/cicd-web:e18a7287f8fe64993795095c5f68e54155d8de6c
+open browser and type localhost
+
+
+2. MLFlow
