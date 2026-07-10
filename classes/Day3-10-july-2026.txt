@@ -1,0 +1,148 @@
+Agenda:
+1. MLFlow
+2. Fullstack ML application development and deployment
+
+Cloud
+https://aws.amazon.com/
+create account
+MLFlow
+
+Steps:
+1. create mlops folder
+2. Open in VS code
+3. Create and activate virtual environment
+python -m venv myenv
+.\myenv\Scripts\activate
+4. use following prompt
+create a python program to understand linear regression using boston housing dataset
+create requirements.txt file
+and make entry of library into it
+scikit_learn
+pandas
+5. Install required libraries and run the program
+pip install -r requirements.txt
+python <programname.py>
+
+6. create a new program by using 1_linear_regression_boston.py to track experiments. Use mlflow
+
+Installed required libraries
+
+open new power shell window inside visual studio code by clicking +
+link next to terminal
+type
+mlflow server
+
+In your original power shell
+execute python program
+python 2_linear_regression_boston_mlflow.py
+
+
+7. create a new program by using 2_linear_regression_boston_mlflow.py to track experiments. Use mlflow. Use different machine learning models such as linear regression,decision tree,svm,etc for this.Use autologging
+
+8. create a new program by using 3_boston_model_comparison_mlflow.py
+in order to compare different models and select the best model
+Ensure to store the best model
+
+AWS
+Set the datacenter closure to you
+
+for example Mumbai or Hyderabad
+
+EC2 - Elastic Cloud Compute
+
+install nginx on ubuntu
+
+https://ubuntu.com/tutorials/install-and-configure-nginx
+sudo apt update
+sudo apt install nginx
+
+check whether nginx is running using public ip in a browser
+
+On Ubuntu, the main Nginx configuration files are located in the /etc/nginx/ directory, while the default web content files are stored in the /var/www/html/
+
+Assignment
+1. Install docker on ubuntu
+
+
+# Add Docker's official GPG key:
+sudo apt update
+sudo apt install ca-certificates curl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+
+# Add the repository to Apt sources:
+sudo tee /etc/apt/sources.list.d/docker.sources <<EOF
+Types: deb
+URIs: https://download.docker.com/linux/ubuntu
+Suites: $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}")
+Components: stable
+Architectures: $(dpkg --print-architecture)
+Signed-By: /etc/apt/keyrings/docker.asc
+EOF
+
+sudo apt update
+
+sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+
+
+sudo systemctl status docker
+
+sudo docker images
+
+sudo docker run hello-world
+
+sudo service nginx stop
+
+
+docker push prasadraghuks/cicd-web
+
+
+to pull this image
+
+sudo docker pull prasadraghuks/cicd-web
+
+sudo docker run -p 80:80 prasadraghuks/cicd-web
+
+Assignment :
+
+pull MySQL server image from dockerhub
+and run
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
