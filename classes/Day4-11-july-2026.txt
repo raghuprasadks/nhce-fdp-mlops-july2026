@@ -14,7 +14,6 @@ python -m venv myenv
 Step 3 : Install flask
 pip install flask
 Step 4 : create app.py
-
 add a product
 code
 name
@@ -27,3 +26,6 @@ product={
 "supplier":"Samsung",
 price:40000
 }
+
+Step 5:
+Open postman and test using get and post method
