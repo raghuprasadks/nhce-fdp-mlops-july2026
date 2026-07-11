@@ -29,3 +29,38 @@ price:40000
 
 Step 5:
 Open postman and test using get and post method
+
+
+https://github.com/raghuprasadks/nhce-fdp-mlops-july2026
+
+
+Steps:
+
+1.Create a linear regression machine learning model using publicly available 
+California housing dataset
+2.I want to create  api for california_housing_model.py using flask. 
+Create new program
+3. I want to test this using for a single house.. 
+can you give me data to test in postman
+
+
+{
+  "MedInc": 8.3252,
+  "HouseAge": 41.0,
+  "AveRooms": 6.984127,
+  "AveBedrms": 1.023638,
+  "Population": 322.0,
+  "AveOccup": 2.555556,
+  "Latitude": 37.88,
+  "Longitude": -122.23
+}
+
+
+4. create a new program using streamlit for this api
+
+pip install streamlit
+
+streamlit run <programname.py>
+
+5.I want to deploy both streamlit and api programs on dockerhub
+
