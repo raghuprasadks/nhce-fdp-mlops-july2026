@@ -1,0 +1,29 @@
+Agenda:
+1. MLops - MLFlow with fullstack application
+
+How to develop Application Programming Interface (API)
+
+Backend API
+Flask
+FastAPI
+Step 1: create mlopsfullstack folder
+Step 2 : Open in visual studio code
+and create/activate virtual environment
+python -m venv myenv
+.\myenv\Scripts\activate
+Step 3 : Install flask
+pip install flask
+Step 4 : create app.py
+
+add a product
+code
+name
+supplier
+price
+JSON - Java Script Object notation
+product={
+"code":1,
+"name":"mobile",
+"supplier":"Samsung",
+price:40000
+}
